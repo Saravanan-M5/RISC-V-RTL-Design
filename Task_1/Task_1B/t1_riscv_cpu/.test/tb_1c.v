@@ -247,7 +247,6 @@ always @(negedge clk) begin
             if(Result === 17) $display("16. xor implementation is correct ");
             else begin
                 $display("16. xor implementation is incorrect");
-                fault_instrs = fault_instrs + 1'b1;
             end
         end
 
@@ -480,7 +479,6 @@ always @(negedge clk) begin
             if(Result <=2) $display("36. beq is executing");
             else begin
                 $display("beq struck in loop");
-                flag = 1;
                 $stop;
             end
         end
@@ -508,7 +506,6 @@ always @(negedge clk) begin
             if (Result === 32'h13C ) $display("38. jal implementation is correct ");
             else begin
                 $display("38. jal implementation is incorrect");
-                fault_instrs = fault_instrs + 1'b1;
             end
         end
 

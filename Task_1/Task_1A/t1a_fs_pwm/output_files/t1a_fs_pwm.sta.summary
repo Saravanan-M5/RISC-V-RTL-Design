@@ -1,0 +1,77 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : -1.655
+TNS   : -15.876
+
+Type  : Slow 1200mV 85C Model Setup 'clk_50MHz'
+Slack : -0.984
+TNS   : -1.339
+
+Type  : Slow 1200mV 85C Model Hold 'clk_50MHz'
+Slack : 0.358
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : 0.415
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk_50MHz'
+Slack : -3.000
+TNS   : -7.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : -1.000
+TNS   : -16.000
+
+Type  : Slow 1200mV 0C Model Setup 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : -1.343
+TNS   : -12.410
+
+Type  : Slow 1200mV 0C Model Setup 'clk_50MHz'
+Slack : -0.807
+TNS   : -0.877
+
+Type  : Slow 1200mV 0C Model Hold 'clk_50MHz'
+Slack : 0.312
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : 0.381
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk_50MHz'
+Slack : -3.000
+TNS   : -7.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : -1.000
+TNS   : -16.000
+
+Type  : Fast 1200mV 0C Model Setup 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : -0.495
+TNS   : -2.650
+
+Type  : Fast 1200mV 0C Model Setup 'clk_50MHz'
+Slack : -0.387
+TNS   : -0.387
+
+Type  : Fast 1200mV 0C Model Hold 'clk_50MHz'
+Slack : 0.187
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : 0.217
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk_50MHz'
+Slack : -3.000
+TNS   : -7.228
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'frequency_scaling:b2v_inst4|clk_5MHz'
+Slack : -1.000
+TNS   : -16.000
+
+------------------------------------------------------------

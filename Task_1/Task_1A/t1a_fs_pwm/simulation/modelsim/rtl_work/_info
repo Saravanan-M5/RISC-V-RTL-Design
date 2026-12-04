@@ -1,0 +1,107 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/simulation/modelsim
+vfrequency_scaling
+Z1 !s110 1794497395
+!i10b 1
+!s100 W=:G04KjKPRS<ZE70_HjV3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I?0153bJL9iSXi6O=C1eY>2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1789755961
+8C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/frequency_scaling.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/frequency_scaling.v
+!i122 2
+L0 20 35
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1794497395.000000
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/frequency_scaling.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code|C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/frequency_scaling.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work +incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code
+Z8 tCvgOpt 0
+vpwm_generator
+R1
+!i10b 1
+!s100 J@Ki`7ilQJCjX15]nU=UP2
+R2
+IHhF790ISfQjU@>g^Cga?D1
+R3
+R0
+w1794497352
+8C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/pwm_generator.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/pwm_generator.v
+!i122 1
+L0 19 36
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/pwm_generator.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code|C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/pwm_generator.v|
+!i113 1
+R6
+R7
+R8
+vt1a_fs_pwm_bdf
+R1
+!i10b 1
+!s100 Fl`Cez^D[I0OKSYU06PeR3
+R2
+I^SA@:^SED3`32Qii?XHlL3
+R3
+R0
+w1789745712
+8C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v
+!i122 0
+L0 20 39
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code|C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v|
+!i113 1
+R6
+R7
+R8
+vtb
+!s110 1794497396
+!i10b 1
+!s100 4Gmhm@^L9Ahl7`DSC2:Nk2
+R2
+I[[oNzIDUn__H>4N6I5MMG0
+R3
+R0
+w1789744282
+8C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/.test/tb.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/.test/tb.v
+!i122 3
+L0 4 121
+R4
+r1
+!s85 0
+31
+!s108 1794497396.000000
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/.test|C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/.test/tb.v|
+!i113 1
+R6
+!s92 -vlog01compat -work work +incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest1/Task_1/Task_1A/t1a_fs_pwm/.test
+R8

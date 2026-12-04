@@ -1,0 +1,977 @@
+
+.temp.file.elf:     file format elf32-littleriscv
+
+SYMBOL TABLE:
+00000000 l    d  .init	00000000 .init
+00000058 l    d  .text	00000000 .text
+02000000 l    d  .data	00000000 .data
+02000000 l    d  .bss	00000000 .bss
+02000000 l    d  .stack	00000000 .stack
+00000000 l    d  .riscv.attributes	00000000 .riscv.attributes
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_macro	00000000 .debug_macro
+00000000 l    df *ABS*	00000000 
+0000036c l     F .text	000000e4 key_fwd
+00000450 l     F .text	000000d8 key_back
+00000528 l     F .text	00000040 add_key
+00000568 l     F .text	000000c8 inv_s
+00000630 l     F .text	00000098 inv_p
+000006c8 l     F .text	00000034 present_msg
+000006fc l     F .text	000000ec edge
+000007e8 l     F .text	00000090 plan_init
+00000878 l     F .text	00000018 start_pass
+00000890 l     F .text	0000009c after_pass
+00000000 l    df *ABS*	00000000 tls.c
+00000000 l    df *ABS*	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000764 l       .debug_info	00000000 
+00000000 g       *ABS*	00000000 __data_size
+02000800 g       .data	00000000 __global_pointer$
+02000000 g       .bss	00000000 __tls_base
+00001000 g       *ABS*	00000000 __flash_size
+00000764  w      .debug_info	00000000 .hidden Path_Planner_Dec.c.249376f7
+000000b8 g       *ABS*	00000000 __stack_size
+00000000 g       *ABS*	00000000 __bss_size
+00000934 g     F .text	00000024 memcpy
+02000000 g       .bss	00000000 __bss_end
+00000000 g       *ABS*	00000000 __tbss_size
+0000092c g     F .text	00000008 _set_tls
+00000000 g     F .init	00000000 _start
+02000000 g       *ABS*	00000000 __ram
+02000000 g       .bss	00000000 __data_end
+00000974 g       .text	00000000 __text_end
+02000000 g       .bss	00000000 __bss_start
+00000958 g     F .text	0000001c memset
+00000058 g     F .text	00000314 main
+00000200 g       *ABS*	00000000 __ram_size
+02000200 g       .init	00000000 __stack
+00000000 g     F *ABS*	00000000 vfscanf
+00000978 g       *ABS*	00000000 __data_source
+00000000 g       *ABS*	00000000 __flash
+02000000 g       .data	00000000 __data_start
+00000000 g     F *ABS*	00000000 vfprintf
+
+
+
+Disassembly of section .init:
+
+00000000 <_start>:
+   0:	    02000117          	auipc	x2,0x2000
+   4:	    20010113          	addi	x2,x2,512 # 2000200 <__stack>
+   8:	    02000197          	auipc	x3,0x2000
+   c:	    7f818193          	addi	x3,x3,2040 # 2000800 <__global_pointer$>
+  10:	    02000517          	auipc	x10,0x2000
+  14:	    ff050513          	addi	x10,x10,-16 # 2000000 <__bss_end>
+  18:	    00001597          	auipc	x11,0x1
+  1c:	    96058593          	addi	x11,x11,-1696 # 978 <__data_source>
+  20:	    00000613          	addi	x12,x0,0
+  24:	    111000ef          	jal	x1,934 <memcpy>
+  28:	    02000517          	auipc	x10,0x2000
+  2c:	    fd850513          	addi	x10,x10,-40 # 2000000 <__bss_end>
+  30:	    00000593          	addi	x11,x0,0
+  34:	    00000613          	addi	x12,x0,0
+  38:	    121000ef          	jal	x1,958 <memset>
+  3c:	    02000517          	auipc	x10,0x2000
+  40:	    fc450513          	addi	x10,x10,-60 # 2000000 <__bss_end>
+  44:	    0e9000ef          	jal	x1,92c <_set_tls>
+  48:	    00000513          	addi	x10,x0,0
+  4c:	    00000593          	addi	x11,x0,0
+  50:	    008000ef          	jal	x1,58 <main>
+  54:	/-- 0000006f          	jal	x0,54 <_start+0x54>
+
+Disassembly of section .text:
+
+00000058 <main>:
+     ### }
+     ### 
+     ### // ##############################################
+     ### 
+     ### // main function
+     ### int main(int argc, char const *argv[]) {
+  58:	                         fc010113          	addi	x2,x2,-64
+  5c:	                         02112e23          	sw	x1,60(x2)
+  60:	                         02812c23          	sw	x8,56(x2)
+  64:	                         02912a23          	sw	x9,52(x2)
+     ###         #define CPU_DONE            (* (volatile uint8_t  * ) 0x0200001c)
+     ### 
+     ###     #endif
+     ### 
+     ###     // read once here: for the next run, the program may write IS_ENCRYPTED = 0
+     ###     uint8_t is_encrypted = IS_ENCRYPTED;
+  68:	                         020007b7          	lui	x15,0x2000
+  6c:	                         0087c483          	lbu	x9,8(x15) # 2000008 <__bss_end+0x8>
+     ### 
+     ###     // the message: bytes 1..5 of the decrypted block (0x00 = no character)
+     ###     uint8_t message[5] = { 0, 0, 0, 0, 0 };
+  70:	                         00012023          	sw	x0,0(x2)
+  74:	                         00010223          	sb	x0,4(x2)
+     ###     // array to store the planned path
+     ###     uint8_t path_planned[40];
+     ###     // index to keep track of the path_planned array
+     ###     uint8_t idx = 0;
+     ### 
+     ###     uint8_t start_point = CURRENT_NODE;   // where the bot is
+  78:	                         00d7c703          	lbu	x14,13(x15)
+     ###     uint8_t is_encrypted = IS_ENCRYPTED;
+  7c:	                         0ff4f493          	andi	x9,x9,255
+     ###     uint8_t start_point = CURRENT_NODE;   // where the bot is
+  80:	                         0ff77713          	andi	x14,x14,255
+     ###     // ############# Add your code here #############
+     ### 
+     ###     // set path_planned[] and idx, message[] when is_encrypted = 1, and the
+     ###     // inputs for the next run (see Outputs at the top of this file)
+     ### 
+     ###     START = start_point;                 // kept in the work area from here on (not in a register)
+  84:	                         02e78023          	sb	x14,32(x15)
+     ### 
+     ###     if (is_encrypted) {
+  88:	/----------------------- 2c048063          	beq	x9,x0,348 <__ram_size+0x148>
+     ###     k[0] = PRESENT_KEY_LO;
+  8c:	|                        00003737          	lui	x14,0x3
+  90:	|                        93a70713          	addi	x14,x14,-1734 # 293a <__flash_size+0x193a>
+  94:	|                        02e79423          	sh	x14,40(x15)
+     ###     k[1] = PRESENT_KEY_MID & 0xFFFF;
+  98:	|                        71800713          	addi	x14,x0,1816
+  9c:	|                        02e79523          	sh	x14,42(x15)
+     ###     k[2] = PRESENT_KEY_MID >> 16;
+  a0:	|                        ffffe737          	lui	x14,0xffffe
+  a4:	|                        5f670713          	addi	x14,x14,1526 # ffffe5f6 <__global_pointer$+0xfdffddf6>
+  a8:	|                        02e79623          	sh	x14,44(x15)
+     ###     k[3] = PRESENT_KEY_HI & 0xFFFF;
+  ac:	|                        ffffc737          	lui	x14,0xffffc
+  b0:	|                        3d470713          	addi	x14,x14,980 # ffffc3d4 <__global_pointer$+0xfdffbbd4>
+  b4:	|                        02e79723          	sh	x14,46(x15)
+     ###     k[4] = PRESENT_KEY_HI >> 16;
+  b8:	|                        ffffa737          	lui	x14,0xffffa
+     ###         present_load(ENCRYPTED_HI, ENCRYPTED_LO);
+  bc:	|                        0007a603          	lw	x12,0(x15)
+     ###     k[4] = PRESENT_KEY_HI >> 16;
+  c0:	|                        1b270713          	addi	x14,x14,434 # ffffa1b2 <__global_pointer$+0xfdff99b2>
+     ###         present_load(ENCRYPTED_HI, ENCRYPTED_LO);
+  c4:	|                        0047a683          	lw	x13,4(x15)
+     ###     k[4] = PRESENT_KEY_HI >> 16;
+  c8:	|                        02e79823          	sh	x14,48(x15)
+     ###     CK = 31; CI = 1;
+  cc:	|                        01f00713          	addi	x14,x0,31
+  d0:	|                        04e78aa3          	sb	x14,85(x15)
+  d4:	|                        00100713          	addi	x14,x0,1
+     ###     BLK[0] = hi;
+  d8:	|                        04c7a423          	sw	x12,72(x15)
+     ###     BLK[1] = lo;
+  dc:	|                        04d7a623          	sw	x13,76(x15)
+     ###     CK = 31; CI = 1;
+  e0:	|                        04e78a23          	sb	x14,84(x15)
+     ###     while (CK != 0) { key_fwd(CI); CI++; CK--; }      // register 1 -> register 32
+  e4:	|                        02000437          	lui	x8,0x2000
+  e8:	|        /-------------> 05544783          	lbu	x15,85(x8) # 2000055 <__bss_end+0x55>
+  ec:	|        |               0ff7f793          	andi	x15,x15,255
+  f0:	|        |     /-------- 1e079e63          	bne	x15,x0,2ec <__ram_size+0xec>
+     ###     add_key();                                         // undo the last round key (K32)
+  f4:	|        |     |         434000ef          	jal	x1,528 <add_key>
+     ###     CI = 31;
+  f8:	|        |     |         01f00793          	addi	x15,x0,31
+  fc:	|        |     |         04f40a23          	sb	x15,84(x8)
+     ###     while (CI != 0) {                                  // rounds 31 .. 1
+ 100:	|        |     |         02000437          	lui	x8,0x2000
+ 104:	|  /-----|-----|-------> 05444783          	lbu	x15,84(x8) # 2000054 <__bss_end+0x54>
+ 108:	|  |     |     |         0ff7f793          	andi	x15,x15,255
+ 10c:	|  |     |  /--|-------- 20079863          	bne	x15,x0,31c <__ram_size+0x11c>
+     ###         present_rounds();
+     ###         // byte 0 = done flag, byte 6 = next pick-up, byte 7 = drop node
+     ###         end_point = BLK[1];                         // drop node
+ 110:	|  |     |  |  |         04c42783          	lw	x15,76(x8)
+     ###         if ((BLK[0] >> 24) == 0) {                  // done flag 0: set up the next move (drop -> next pick-up)
+ 114:	|  |     |  |  |         04b44703          	lbu	x14,75(x8)
+     ###         end_point = BLK[1];                         // drop node
+ 118:	|  |     |  |  |         0ff7f513          	andi	x10,x15,255
+     ###         if ((BLK[0] >> 24) == 0) {                  // done flag 0: set up the next move (drop -> next pick-up)
+ 11c:	|  |  /--|--|--|-------- 00071c63          	bne	x14,x0,134 <__stack_size+0x7c>
+     ###             IS_ENCRYPTED = 0;
+     ###             NEXT_NODE    = BLK[1] >> 8;             // next pick-up node
+ 120:	|  |  |  |  |  |         0087d793          	srli	x15,x15,0x8
+     ###             IS_ENCRYPTED = 0;
+ 124:	|  |  |  |  |  |         00040423          	sb	x0,8(x8)
+     ###             NEXT_NODE    = BLK[1] >> 8;             // next pick-up node
+ 128:	|  |  |  |  |  |         0ff7f793          	andi	x15,x15,255
+ 12c:	|  |  |  |  |  |         00f40623          	sb	x15,12(x8)
+     ###             CURRENT_NODE = end_point;               // the bot will be at the drop node
+ 130:	|  |  |  |  |  |         00a406a3          	sb	x10,13(x8)
+     ###     if (!plan_init(t, path)) return 1;                 // not a valid node
+ 134:	|  |  >--|--|--|-------> 00810593          	addi	x11,x2,8
+ 138:	|  |  |  |  |  |         6b0000ef          	jal	x1,7e8 <plan_init>
+ 13c:	|  |  |  |  |  |         00100413          	addi	x8,x0,1
+ 140:	|  |  |  |  |  |  /----- 14050263          	beq	x10,x0,284 <__ram_size+0x84>
+     ###         start_pass();
+ 144:	|  |  |  |  |  |  |  /-> 734000ef          	jal	x1,878 <start_pass>
+     ###         EDGE_LIST(EDGE)                                // visit every edge once
+ 148:	|  |  |  |  |  |  |  |   0441e537          	lui	x10,0x441e
+ 14c:	|  |  |  |  |  |  |  |   5b0000ef          	jal	x1,6fc <edge>
+ 150:	|  |  |  |  |  |  |  |   0461e537          	lui	x10,0x461e
+ 154:	|  |  |  |  |  |  |  |   5a8000ef          	jal	x1,6fc <edge>
+ 158:	|  |  |  |  |  |  |  |   0450a537          	lui	x10,0x450a
+ 15c:	|  |  |  |  |  |  |  |   5a0000ef          	jal	x1,6fc <edge>
+ 160:	|  |  |  |  |  |  |  |   064c8537          	lui	x10,0x64c8
+ 164:	|  |  |  |  |  |  |  |   598000ef          	jal	x1,6fc <edge>
+ 168:	|  |  |  |  |  |  |  |   0840a537          	lui	x10,0x840a
+ 16c:	|  |  |  |  |  |  |  |   590000ef          	jal	x1,6fc <edge>
+ 170:	|  |  |  |  |  |  |  |   0c60a537          	lui	x10,0xc60a
+ 174:	|  |  |  |  |  |  |  |   588000ef          	jal	x1,6fc <edge>
+ 178:	|  |  |  |  |  |  |  |   10e1e537          	lui	x10,0x10e1e
+ 17c:	|  |  |  |  |  |  |  |   580000ef          	jal	x1,6fc <edge>
+ 180:	|  |  |  |  |  |  |  |   14716537          	lui	x10,0x14716
+ 184:	|  |  |  |  |  |  |  |   578000ef          	jal	x1,6fc <edge>
+ 188:	|  |  |  |  |  |  |  |   14816537          	lui	x10,0x14816
+ 18c:	|  |  |  |  |  |  |  |   570000ef          	jal	x1,6fc <edge>
+ 190:	|  |  |  |  |  |  |  |   1cf16537          	lui	x10,0x1cf16
+ 194:	|  |  |  |  |  |  |  |   568000ef          	jal	x1,6fc <edge>
+ 198:	|  |  |  |  |  |  |  |   1ca0a537          	lui	x10,0x1ca0a
+ 19c:	|  |  |  |  |  |  |  |   560000ef          	jal	x1,6fc <edge>
+ 1a0:	|  |  |  |  |  |  |  |   20b0a537          	lui	x10,0x20b0a
+ 1a4:	|  |  |  |  |  |  |  |   558000ef          	jal	x1,6fc <edge>
+ 1a8:	|  |  |  |  |  |  |  |   21416537          	lui	x10,0x21416
+ 1ac:	|  |  |  |  |  |  |  |   550000ef          	jal	x1,6fc <edge>
+ 1b0:	|  |  |  |  |  |  |  |   24b0e537          	lui	x10,0x24b0e
+ 1b4:	|  |  |  |  |  |  |  |   548000ef          	jal	x1,6fc <edge>
+ 1b8:	|  |  |  |  |  |  |  |   24c0a537          	lui	x10,0x24c0a
+ 1bc:	|  |  |  |  |  |  |  |   540000ef          	jal	x1,6fc <edge>
+ 1c0:	|  |  |  |  |  |  |  |   2d30e537          	lui	x10,0x2d30e
+ 1c4:	|  |  |  |  |  |  |  |   538000ef          	jal	x1,6fc <edge>
+ 1c8:	|  |  |  |  |  |  |  |   4930a537          	lui	x10,0x4930a
+ 1cc:	|  |  |  |  |  |  |  |   530000ef          	jal	x1,6fc <edge>
+ 1d0:	|  |  |  |  |  |  |  |   34e0a537          	lui	x10,0x34e0a
+ 1d4:	|  |  |  |  |  |  |  |   528000ef          	jal	x1,6fc <edge>
+ 1d8:	|  |  |  |  |  |  |  |   38f0a537          	lui	x10,0x38f0a
+ 1dc:	|  |  |  |  |  |  |  |   520000ef          	jal	x1,6fc <edge>
+ 1e0:	|  |  |  |  |  |  |  |   35e26537          	lui	x10,0x35e26
+ 1e4:	|  |  |  |  |  |  |  |   518000ef          	jal	x1,6fc <edge>
+ 1e8:	|  |  |  |  |  |  |  |   4110a537          	lui	x10,0x4110a
+ 1ec:	|  |  |  |  |  |  |  |   510000ef          	jal	x1,6fc <edge>
+ 1f0:	|  |  |  |  |  |  |  |   4170e537          	lui	x10,0x4170e
+ 1f4:	|  |  |  |  |  |  |  |   508000ef          	jal	x1,6fc <edge>
+ 1f8:	|  |  |  |  |  |  |  |   5150a537          	lui	x10,0x5150a
+ 1fc:	|  |  |  |  |  |  |  |   500000ef          	jal	x1,6fc <edge>
+ 200:	|  |  |  |  |  |  |  |   51b16537          	lui	x10,0x51b16
+ 204:	|  |  |  |  |  |  |  |   4f8000ef          	jal	x1,6fc <edge>
+ 208:	|  |  |  |  |  |  |  |   5990a537          	lui	x10,0x5990a
+ 20c:	|  |  |  |  |  |  |  |   4f0000ef          	jal	x1,6fc <edge>
+ 210:	|  |  |  |  |  |  |  |   5d90e537          	lui	x10,0x5d90e
+ 214:	|  |  |  |  |  |  |  |   4e8000ef          	jal	x1,6fc <edge>
+ 218:	|  |  |  |  |  |  |  |   5da0a537          	lui	x10,0x5da0a
+ 21c:	|  |  |  |  |  |  |  |   4e0000ef          	jal	x1,6fc <edge>
+ 220:	|  |  |  |  |  |  |  |   61b0a537          	lui	x10,0x61b0a
+ 224:	|  |  |  |  |  |  |  |   4d8000ef          	jal	x1,6fc <edge>
+ 228:	|  |  |  |  |  |  |  |   69d16537          	lui	x10,0x69d16
+ 22c:	|  |  |  |  |  |  |  |   4d0000ef          	jal	x1,6fc <edge>
+ 230:	|  |  |  |  |  |  |  |   6dd16537          	lui	x10,0x6dd16
+ 234:	|  |  |  |  |  |  |  |   4c8000ef          	jal	x1,6fc <edge>
+ 238:	|  |  |  |  |  |  |  |   7600a537          	lui	x10,0x7600a
+ 23c:	|  |  |  |  |  |  |  |   4c0000ef          	jal	x1,6fc <edge>
+ 240:	|  |  |  |  |  |  |  |   81c1e537          	lui	x10,0x81c1e
+ 244:	|  |  |  |  |  |  |  |   4b8000ef          	jal	x1,6fc <edge>
+ 248:	|  |  |  |  |  |  |  |   71f0a537          	lui	x10,0x71f0a
+ 24c:	|  |  |  |  |  |  |  |   4b0000ef          	jal	x1,6fc <edge>
+ 250:	|  |  |  |  |  |  |  |   7e20a537          	lui	x10,0x7e20a
+ 254:	|  |  |  |  |  |  |  |   4a8000ef          	jal	x1,6fc <edge>
+ 258:	|  |  |  |  |  |  |  |   7e326537          	lui	x10,0x7e326
+ 25c:	|  |  |  |  |  |  |  |   4a0000ef          	jal	x1,6fc <edge>
+ 260:	|  |  |  |  |  |  |  |   7a326537          	lui	x10,0x7a326
+ 264:	|  |  |  |  |  |  |  |   498000ef          	jal	x1,6fc <edge>
+ 268:	|  |  |  |  |  |  |  |   7a10a537          	lui	x10,0x7a10a
+ 26c:	|  |  |  |  |  |  |  |   490000ef          	jal	x1,6fc <edge>
+     ###     } while (after_pass());
+ 270:	|  |  |  |  |  |  |  |   620000ef          	jal	x1,890 <after_pass>
+ 274:	|  |  |  |  |  |  |  \-- ec0518e3          	bne	x10,x0,144 <__stack_size+0x8c>
+     ###     return CNT;
+ 278:	|  |  |  |  |  |  |      020007b7          	lui	x15,0x2000
+ 27c:	|  |  |  |  |  |  |      0467c403          	lbu	x8,70(x15) # 2000046 <__bss_end+0x46>
+ 280:	|  |  |  |  |  |  |      0ff47413          	andi	x8,x8,255
+     ###     }
+     ### 
+     ###     idx = plan_path(end_point, path_planned);
+     ### 
+     ###     // the message is copied last, straight from the saved block (it is not kept in registers)
+     ###     if (is_encrypted) present_msg(message);
+ 284:	|  |  |  |  |  |  \--/-X 02048c63          	beq	x9,x0,2bc <__ram_size+0xbc>
+ 288:	|  |  |  |  |  |     |   00010513          	addi	x10,x2,0
+ 28c:	|  |  |  |  |  |     |   43c000ef          	jal	x1,6c8 <present_msg>
+     ### 
+     ###     // ##############################################
+     ### 
+     ###     // the message bytes are written into data memory (encrypted block only).
+     ###     if (is_encrypted) {
+     ###         MESSAGE_0 = message[0];
+ 290:	|  |  |  |  |  |     |   00014703          	lbu	x14,0(x2)
+ 294:	|  |  |  |  |  |     |   020007b7          	lui	x15,0x2000
+ 298:	|  |  |  |  |  |     |   00e78823          	sb	x14,16(x15) # 2000010 <__bss_end+0x10>
+     ###         MESSAGE_1 = message[1];
+ 29c:	|  |  |  |  |  |     |   00114703          	lbu	x14,1(x2)
+ 2a0:	|  |  |  |  |  |     |   00e788a3          	sb	x14,17(x15)
+     ###         MESSAGE_2 = message[2];
+ 2a4:	|  |  |  |  |  |     |   00214703          	lbu	x14,2(x2)
+ 2a8:	|  |  |  |  |  |     |   00e78923          	sb	x14,18(x15)
+     ###         MESSAGE_3 = message[3];
+ 2ac:	|  |  |  |  |  |     |   00314703          	lbu	x14,3(x2)
+ 2b0:	|  |  |  |  |  |     |   00e789a3          	sb	x14,19(x15)
+     ###         MESSAGE_4 = message[4];
+ 2b4:	|  |  |  |  |  |     |   00414703          	lbu	x14,4(x2)
+ 2b8:	|  |  |  |  |  |     |   00e78a23          	sb	x14,20(x15)
+     ###     if (!plan_init(t, path)) return 1;                 // not a valid node
+ 2bc:	|  |  |  |  |  |     \-> 00000793          	addi	x15,x0,0
+     ###     }
+     ###     // the node values are written into data memory sequentially.
+     ###     for (int i = 0; i < idx; ++i) {
+     ###         NODE_POINT = path_planned[i];
+ 2c0:	|  |  |  |  |  |         02000737          	lui	x14,0x2000
+     ###     for (int i = 0; i < idx; ++i) {
+ 2c4:	|  |  |  |  |  |  /--/-X 0887c863          	blt	x15,x8,354 <__ram_size+0x154>
+     ###     }
+     ###     // Path Planning Computation Done Flag
+     ###     CPU_DONE = 1;
+ 2c8:	|  |  |  |  |  |  |  |   020007b7          	lui	x15,0x2000
+ 2cc:	|  |  |  |  |  |  |  |   00100713          	addi	x14,x0,1
+ 2d0:	|  |  |  |  |  |  |  |   00e78e23          	sb	x14,28(x15) # 200001c <__bss_end+0x1c>
+     ###         }
+     ### 
+     ###     #endif
+     ### 
+     ###     return 0;
+ 2d4:	|  |  |  |  |  |  |  |   03c12083          	lw	x1,60(x2)
+ 2d8:	|  |  |  |  |  |  |  |   03812403          	lw	x8,56(x2)
+ 2dc:	|  |  |  |  |  |  |  |   03412483          	lw	x9,52(x2)
+ 2e0:	|  |  |  |  |  |  |  |   00000513          	addi	x10,x0,0
+ 2e4:	|  |  |  |  |  |  |  |   04010113          	addi	x2,x2,64
+ 2e8:	|  |  |  |  |  |  |  |   00008067          	jalr	x0,0(x1)
+     ###     while (CK != 0) { key_fwd(CI); CI++; CK--; }      // register 1 -> register 32
+ 2ec:	|  |  |  |  |  \--|--|-> 05444503          	lbu	x10,84(x8)
+ 2f0:	|  |  |  |  |     |  |   0ff57513          	andi	x10,x10,255
+ 2f4:	|  |  |  |  |     |  |   078000ef          	jal	x1,36c <key_fwd>
+ 2f8:	|  |  |  |  |     |  |   05444783          	lbu	x15,84(x8)
+ 2fc:	|  |  |  |  |     |  |   00178793          	addi	x15,x15,1
+ 300:	|  |  |  |  |     |  |   0ff7f793          	andi	x15,x15,255
+ 304:	|  |  |  |  |     |  |   04f40a23          	sb	x15,84(x8)
+ 308:	|  |  |  |  |     |  |   05544783          	lbu	x15,85(x8)
+ 30c:	|  |  |  |  |     |  |   fff78793          	addi	x15,x15,-1
+ 310:	|  |  |  |  |     |  |   0ff7f793          	andi	x15,x15,255
+ 314:	|  |  |  |  |     |  |   04f40aa3          	sb	x15,85(x8)
+ 318:	|  |  |  \--|-----|--|-- dd1ff06f          	jal	x0,e8 <__stack_size+0x30>
+     ###         key_back(CI);
+ 31c:	|  |  |     \-----|--|-> 05444503          	lbu	x10,84(x8)
+ 320:	|  |  |           |  |   0ff57513          	andi	x10,x10,255
+ 324:	|  |  |           |  |   12c000ef          	jal	x1,450 <key_back>
+     ###         inv_p();
+ 328:	|  |  |           |  |   308000ef          	jal	x1,630 <inv_p>
+     ###         inv_s();
+ 32c:	|  |  |           |  |   23c000ef          	jal	x1,568 <inv_s>
+     ###         add_key();
+ 330:	|  |  |           |  |   1f8000ef          	jal	x1,528 <add_key>
+     ###         CI--;
+ 334:	|  |  |           |  |   05444783          	lbu	x15,84(x8)
+ 338:	|  |  |           |  |   fff78793          	addi	x15,x15,-1
+ 33c:	|  |  |           |  |   0ff7f793          	andi	x15,x15,255
+ 340:	|  |  |           |  |   04f40a23          	sb	x15,84(x8)
+ 344:	|  \--|-----------|--|-- dc1ff06f          	jal	x0,104 <__stack_size+0x4c>
+     ###         end_point = NEXT_NODE;
+ 348:	\-----|-----------|--|-> 00c7c503          	lbu	x10,12(x15)
+ 34c:	      |           |  |   0ff57513          	andi	x10,x10,255
+ 350:	      \-----------|--|-- de5ff06f          	jal	x0,134 <__stack_size+0x7c>
+     ###         NODE_POINT = path_planned[i];
+ 354:	                  |  \-> 00810693          	addi	x13,x2,8
+ 358:	                  |      00f686b3          	add	x13,x13,x15
+ 35c:	                  |      0006c683          	lbu	x13,0(x13)
+     ###     for (int i = 0; i < idx; ++i) {
+ 360:	                  |      00178793          	addi	x15,x15,1
+     ###         NODE_POINT = path_planned[i];
+ 364:	                  |      00d70c23          	sb	x13,24(x14) # 2000018 <__bss_end+0x18>
+     ###     for (int i = 0; i < idx; ++i) {
+ 368:	                  \----- f5dff06f          	jal	x0,2c4 <__ram_size+0xc4>
+
+0000036c <key_fwd>:
+     ###     uint16_t a = k[0], b = k[1];
+ 36c:	       02000737          	lui	x14,0x2000
+ 370:	       02a75783          	lhu	x15,42(x14) # 200002a <__bss_end+0x2a>
+     ###     k[0] = (k[1] >> 3) | ((k[2] & 7) << 13);
+ 374:	       02c75583          	lhu	x11,44(x14)
+     ###     uint16_t a = k[0], b = k[1];
+ 378:	       02875683          	lhu	x13,40(x14)
+     ###     k[0] = (k[1] >> 3) | ((k[2] & 7) << 13);
+ 37c:	       0037d613          	srli	x12,x15,0x3
+ 380:	       00d59593          	slli	x11,x11,0xd
+ 384:	       00b66633          	or	x12,x12,x11
+ 388:	       02c71423          	sh	x12,40(x14)
+     ###     k[1] = (k[2] >> 3) | ((k[3] & 7) << 13);
+ 38c:	       02e75583          	lhu	x11,46(x14)
+ 390:	       02c75603          	lhu	x12,44(x14)
+     ###     k[4] = (a >> 3)    | ((b & 7) << 13);
+ 394:	       00d79793          	slli	x15,x15,0xd
+     ###     k[1] = (k[2] >> 3) | ((k[3] & 7) << 13);
+ 398:	       00d59593          	slli	x11,x11,0xd
+ 39c:	       00365613          	srli	x12,x12,0x3
+ 3a0:	       00b66633          	or	x12,x12,x11
+ 3a4:	       02c71523          	sh	x12,42(x14)
+     ###     k[2] = (k[3] >> 3) | ((k[4] & 7) << 13);
+ 3a8:	       03075583          	lhu	x11,48(x14)
+ 3ac:	       02e75603          	lhu	x12,46(x14)
+ 3b0:	       00d59593          	slli	x11,x11,0xd
+ 3b4:	       00365613          	srli	x12,x12,0x3
+ 3b8:	       00b66633          	or	x12,x12,x11
+ 3bc:	       02c71623          	sh	x12,44(x14)
+     ###     k[3] = (k[4] >> 3) | ((a & 7) << 13);
+ 3c0:	       03075603          	lhu	x12,48(x14)
+ 3c4:	       00d69593          	slli	x11,x13,0xd
+ 3c8:	       00365613          	srli	x12,x12,0x3
+ 3cc:	       00b66633          	or	x12,x12,x11
+ 3d0:	       02c71723          	sh	x12,46(x14)
+     ###     k[4] = (a >> 3)    | ((b & 7) << 13);
+ 3d4:	       0036d713          	srli	x14,x13,0x3
+ 3d8:	       00f767b3          	or	x15,x14,x15
+     ###     k[4] = (k[4] & 0x0FFF) | ((uint16_t)SBOX(k[4] >> 12) << 12);
+ 3dc:	       01079793          	slli	x15,x15,0x10
+ 3e0:	       0107d793          	srli	x15,x15,0x10
+ 3e4:	       01471713          	slli	x14,x14,0x14
+ 3e8:	       00c7d793          	srli	x15,x15,0xc
+ 3ec:	       01475693          	srli	x13,x14,0x14
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 3f0:	       0087f713          	andi	x14,x15,8
+ 3f4:	/----- 04071863          	bne	x14,x0,444 <key_fwd+0xd8>
+ 3f8:	|      da09b737          	lui	x14,0xda09b
+ 3fc:	|      65c70713          	addi	x14,x14,1628 # da09b65c <__global_pointer$+0xd809ae5c>
+ 400:	|  /-> 00279793          	slli	x15,x15,0x2
+ 404:	|  |   01c7f793          	andi	x15,x15,28
+ 408:	|  |   00f757b3          	srl	x15,x14,x15
+     ###     k[4] = (k[4] & 0x0FFF) | ((uint16_t)SBOX(k[4] >> 12) << 12);
+ 40c:	|  |   02000637          	lui	x12,0x2000
+ 410:	|  |   00f7f793          	andi	x15,x15,15
+     ###     k[0] ^= (i & 1) << 15;
+ 414:	|  |   02865703          	lhu	x14,40(x12) # 2000028 <__bss_end+0x28>
+     ###     k[4] = (k[4] & 0x0FFF) | ((uint16_t)SBOX(k[4] >> 12) << 12);
+ 418:	|  |   00c79793          	slli	x15,x15,0xc
+ 41c:	|  |   00f6e7b3          	or	x15,x13,x15
+ 420:	|  |   02f61823          	sh	x15,48(x12)
+     ###     k[0] ^= (i & 1) << 15;
+ 424:	|  |   00f51793          	slli	x15,x10,0xf
+ 428:	|  |   00e7c7b3          	xor	x15,x15,x14
+ 42c:	|  |   02f61423          	sh	x15,40(x12)
+     ###     k[1] ^= i >> 1;
+ 430:	|  |   02a65783          	lhu	x15,42(x12)
+ 434:	|  |   00155513          	srli	x10,x10,0x1
+ 438:	|  |   00f54533          	xor	x10,x10,x15
+ 43c:	|  |   02a61523          	sh	x10,42(x12)
+     ### }
+ 440:	|  |   00008067          	jalr	x0,0(x1)
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 444:	\--|-> 21749737          	lui	x14,0x21749
+ 448:	   |   fe370713          	addi	x14,x14,-29 # 21748fe3 <__global_pointer$+0x1f7487e3>
+ 44c:	   \-- fb5ff06f          	jal	x0,400 <key_fwd+0x94>
+
+00000450 <key_back>:
+     ###     k[0] ^= (i & 1) << 15;
+ 450:	       020007b7          	lui	x15,0x2000
+ 454:	       0287d683          	lhu	x13,40(x15) # 2000028 <__bss_end+0x28>
+ 458:	       00f51713          	slli	x14,x10,0xf
+     ###     k[1] ^= i >> 1;
+ 45c:	       00155513          	srli	x10,x10,0x1
+     ###     k[0] ^= (i & 1) << 15;
+ 460:	       00d74733          	xor	x14,x14,x13
+ 464:	       02e79423          	sh	x14,40(x15)
+     ###     k[1] ^= i >> 1;
+ 468:	       02a7d703          	lhu	x14,42(x15)
+     ###     k[4] = (k[4] & 0x0FFF) | ((uint16_t)ISBOX(k[4] >> 12) << 12);
+ 46c:	       0307d683          	lhu	x13,48(x15)
+     ###     k[1] ^= i >> 1;
+ 470:	       00e54533          	xor	x10,x10,x14
+ 474:	       02a79523          	sh	x10,42(x15)
+     ###     k[4] = (k[4] & 0x0FFF) | ((uint16_t)ISBOX(k[4] >> 12) << 12);
+ 478:	       01469793          	slli	x15,x13,0x14
+ 47c:	       00c6d693          	srli	x13,x13,0xc
+ 480:	       0147d713          	srli	x14,x15,0x14
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 484:	       0086f793          	andi	x15,x13,8
+ 488:	/----- 08079a63          	bne	x15,x0,51c <key_back+0xcc>
+ 48c:	|      d21c97b7          	lui	x15,0xd21c9
+ 490:	|      fe578793          	addi	x15,x15,-27 # d21c8fe5 <__global_pointer$+0xd01c87e5>
+ 494:	|  /-> 00269693          	slli	x13,x13,0x2
+ 498:	|  |   01c6f693          	andi	x13,x13,28
+ 49c:	|  |   00d7d7b3          	srl	x15,x15,x13
+     ###     k[4] = (k[4] & 0x0FFF) | ((uint16_t)ISBOX(k[4] >> 12) << 12);
+ 4a0:	|  |   00f7f793          	andi	x15,x15,15
+ 4a4:	|  |   00c79793          	slli	x15,x15,0xc
+ 4a8:	|  |   00f767b3          	or	x15,x14,x15
+ 4ac:	|  |   02000737          	lui	x14,0x2000
+     ###     k[0] = (k[4] << 3) | (k[3] >> 13);
+ 4b0:	|  |   02e75603          	lhu	x12,46(x14) # 200002e <__bss_end+0x2e>
+     ###     a = k[0]; b = k[1];
+ 4b4:	|  |   02875583          	lhu	x11,40(x14)
+     ###     k[0] = (k[4] << 3) | (k[3] >> 13);
+ 4b8:	|  |   00379513          	slli	x10,x15,0x3
+ 4bc:	|  |   00d65613          	srli	x12,x12,0xd
+ 4c0:	|  |   00a66633          	or	x12,x12,x10
+ 4c4:	|  |   02c71423          	sh	x12,40(x14)
+     ###     k[1] = (a << 3)    | (k[4] >> 13);
+ 4c8:	|  |   00d7d793          	srli	x15,x15,0xd
+ 4cc:	|  |   00359613          	slli	x12,x11,0x3
+ 4d0:	|  |   00c7e7b3          	or	x15,x15,x12
+     ###     a = k[0]; b = k[1];
+ 4d4:	|  |   02a75683          	lhu	x13,42(x14)
+     ###     k[4] = (k[3] << 3) | (k[2] >> 13);
+ 4d8:	|  |   02c75603          	lhu	x12,44(x14)
+     ###     k[1] = (a << 3)    | (k[4] >> 13);
+ 4dc:	|  |   02f71523          	sh	x15,42(x14)
+     ###     k[4] = (k[3] << 3) | (k[2] >> 13);
+ 4e0:	|  |   02e75783          	lhu	x15,46(x14)
+ 4e4:	|  |   00d65613          	srli	x12,x12,0xd
+     ###     k[2] = (b << 3)    | (a >> 13);
+ 4e8:	|  |   00d5d593          	srli	x11,x11,0xd
+     ###     k[4] = (k[3] << 3) | (k[2] >> 13);
+ 4ec:	|  |   00379793          	slli	x15,x15,0x3
+ 4f0:	|  |   00c7e7b3          	or	x15,x15,x12
+ 4f4:	|  |   02f71823          	sh	x15,48(x14)
+     ###     k[3] = (k[2] << 3) | (b >> 13);
+ 4f8:	|  |   02c75783          	lhu	x15,44(x14)
+ 4fc:	|  |   00d6d613          	srli	x12,x13,0xd
+     ###     k[2] = (b << 3)    | (a >> 13);
+ 500:	|  |   00369693          	slli	x13,x13,0x3
+     ###     k[3] = (k[2] << 3) | (b >> 13);
+ 504:	|  |   00379793          	slli	x15,x15,0x3
+ 508:	|  |   00c7e7b3          	or	x15,x15,x12
+     ###     k[2] = (b << 3)    | (a >> 13);
+ 50c:	|  |   00b6e6b3          	or	x13,x13,x11
+     ###     k[3] = (k[2] << 3) | (b >> 13);
+ 510:	|  |   02f71723          	sh	x15,46(x14)
+     ###     k[2] = (b << 3)    | (a >> 13);
+ 514:	|  |   02d71623          	sh	x13,44(x14)
+     ### }
+ 518:	|  |   00008067          	jalr	x0,0(x1)
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 51c:	\--|-> a97037b7          	lui	x15,0xa9703
+ 520:	   |   64b78793          	addi	x15,x15,1611 # a970364b <__global_pointer$+0xa7702e4b>
+ 524:	   \-- f71ff06f          	jal	x0,494 <key_back+0x44>
+
+00000528 <add_key>:
+     ###     BLK[0] ^= ((uint32_t)KEY[4] << 16) | KEY[3];
+ 528:	020007b7          	lui	x15,0x2000
+ 52c:	0307d703          	lhu	x14,48(x15) # 2000030 <__bss_end+0x30>
+ 530:	02e7d683          	lhu	x13,46(x15)
+ 534:	01071713          	slli	x14,x14,0x10
+ 538:	00d76733          	or	x14,x14,x13
+ 53c:	0487a683          	lw	x13,72(x15)
+ 540:	00d74733          	xor	x14,x14,x13
+ 544:	04e7a423          	sw	x14,72(x15)
+     ###     BLK[1] ^= ((uint32_t)KEY[2] << 16) | KEY[1];
+ 548:	02c7d703          	lhu	x14,44(x15)
+ 54c:	02a7d683          	lhu	x13,42(x15)
+ 550:	01071713          	slli	x14,x14,0x10
+ 554:	00d76733          	or	x14,x14,x13
+ 558:	04c7a683          	lw	x13,76(x15)
+ 55c:	00d74733          	xor	x14,x14,x13
+ 560:	04e7a623          	sw	x14,76(x15)
+     ### }
+ 564:	00008067          	jalr	x0,0(x1)
+
+00000568 <inv_s>:
+     ###         w = BLK[j]; r = 0;
+ 568:	       020007b7          	lui	x15,0x2000
+ 56c:	       0487a303          	lw	x6,72(x15) # 2000048 <__bss_end+0x48>
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 570:	       a9703537          	lui	x10,0xa9703
+ 574:	       d21c9837          	lui	x16,0xd21c9
+     ###         w = BLK[j]; r = 0;
+ 578:	       00000713          	addi	x14,x0,0
+ 57c:	       00000593          	addi	x11,x0,0
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 580:	       64b50513          	addi	x10,x10,1611 # a970364b <__global_pointer$+0xa7702e4b>
+ 584:	       fe580813          	addi	x16,x16,-27 # d21c8fe5 <__global_pointer$+0xd01c87e5>
+     ###         for (n = 0; n < 32; n += 4) r |= (uint32_t)ISBOX((w >> n) & 15) << n;
+ 588:	       02000893          	addi	x17,x0,32
+ 58c:	/----> 00e357b3          	srl	x15,x6,x14
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 590:	|      0087f613          	andi	x12,x15,8
+ 594:	|      00f7f693          	andi	x13,x15,15
+ 598:	|      00050793          	addi	x15,x10,0
+ 59c:	|  /-- 00061463          	bne	x12,x0,5a4 <inv_s+0x3c>
+ 5a0:	|  |   00080793          	addi	x15,x16,0
+ 5a4:	|  \-> 00269693          	slli	x13,x13,0x2
+ 5a8:	|      01c6f693          	andi	x13,x13,28
+ 5ac:	|      00d7d7b3          	srl	x15,x15,x13
+     ###         for (n = 0; n < 32; n += 4) r |= (uint32_t)ISBOX((w >> n) & 15) << n;
+ 5b0:	|      00f7f793          	andi	x15,x15,15
+ 5b4:	|      00e797b3          	sll	x15,x15,x14
+ 5b8:	|      00470713          	addi	x14,x14,4
+ 5bc:	|      00f5e5b3          	or	x11,x11,x15
+ 5c0:	\----- fd1716e3          	bne	x14,x17,58c <inv_s+0x24>
+     ###         BLK[j] = r;
+ 5c4:	       020007b7          	lui	x15,0x2000
+     ###         w = BLK[j]; r = 0;
+ 5c8:	       04c7a303          	lw	x6,76(x15) # 200004c <__bss_end+0x4c>
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 5cc:	       a9703537          	lui	x10,0xa9703
+ 5d0:	       d21c9837          	lui	x16,0xd21c9
+     ###         BLK[j] = r;
+ 5d4:	       04b7a423          	sw	x11,72(x15)
+     ###         w = BLK[j]; r = 0;
+ 5d8:	       00000713          	addi	x14,x0,0
+ 5dc:	       00000593          	addi	x11,x0,0
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 5e0:	       64b50513          	addi	x10,x10,1611 # a970364b <__global_pointer$+0xa7702e4b>
+ 5e4:	       fe580813          	addi	x16,x16,-27 # d21c8fe5 <__global_pointer$+0xd01c87e5>
+     ###         for (n = 0; n < 32; n += 4) r |= (uint32_t)ISBOX((w >> n) & 15) << n;
+ 5e8:	       02000893          	addi	x17,x0,32
+ 5ec:	/----> 00e357b3          	srl	x15,x6,x14
+     ###     return (uint8_t)((((x & 8) ? hi : lo) >> ((x & 7) << 2)) & 15);
+ 5f0:	|      0087f613          	andi	x12,x15,8
+ 5f4:	|      00f7f693          	andi	x13,x15,15
+ 5f8:	|      00050793          	addi	x15,x10,0
+ 5fc:	|  /-- 00061463          	bne	x12,x0,604 <inv_s+0x9c>
+ 600:	|  |   00080793          	addi	x15,x16,0
+ 604:	|  \-> 00269693          	slli	x13,x13,0x2
+ 608:	|      01c6f693          	andi	x13,x13,28
+ 60c:	|      00d7d7b3          	srl	x15,x15,x13
+     ###         for (n = 0; n < 32; n += 4) r |= (uint32_t)ISBOX((w >> n) & 15) << n;
+ 610:	|      00f7f793          	andi	x15,x15,15
+ 614:	|      00e797b3          	sll	x15,x15,x14
+ 618:	|      00470713          	addi	x14,x14,4
+ 61c:	|      00f5e5b3          	or	x11,x11,x15
+ 620:	\----- fd1716e3          	bne	x14,x17,5ec <inv_s+0x84>
+     ###         BLK[j] = r;
+ 624:	       020007b7          	lui	x15,0x2000
+ 628:	       04b7a623          	sw	x11,76(x15) # 200004c <__bss_end+0x4c>
+     ### }
+ 62c:	       00008067          	jalr	x0,0(x1)
+
+00000630 <inv_p>:
+     ###     uint32_t rh = BLK[0] & 0x80000000u, rl = 0, b;
+ 630:	                      020007b7          	lui	x15,0x2000
+ 634:	                      0487a503          	lw	x10,72(x15) # 2000048 <__bss_end+0x48>
+ 638:	                      80000637          	lui	x12,0x80000
+ 63c:	                      00000693          	addi	x13,x0,0
+ 640:	                      00c57633          	and	x12,x10,x12
+     ###     uint8_t j, s = 0;                       // s = (4*j) mod 63
+ 644:	                      00000713          	addi	x14,x0,0
+     ###     uint32_t rh = BLK[0] & 0x80000000u, rl = 0, b;
+ 648:	                      00000593          	addi	x11,x0,0
+     ###         b = (j < 32) ? (BLK[1] >> j) : (BLK[0] >> (j - 32));
+ 64c:	                      01f00813          	addi	x16,x0,31
+ 650:	                      02000e37          	lui	x28,0x2000
+     ###         if (s >= 63) s -= 63;
+ 654:	                      03e00313          	addi	x6,x0,62
+     ###     for (j = 0; j < 63; j++) {
+ 658:	                      03f00893          	addi	x17,x0,63
+     ###         b = (j < 32) ? (BLK[1] >> j) : (BLK[0] >> (j - 32));
+ 65c:	/-----------------/-X 04d86463          	bltu	x16,x13,6a4 <inv_p+0x74>
+ 660:	|                 |   04ce2783          	lw	x15,76(x28) # 200004c <__bss_end+0x4c>
+ 664:	|                 |   00d7d7b3          	srl	x15,x15,x13
+     ###         b &= 1;
+ 668:	|        /--------|-> 0017f793          	andi	x15,x15,1
+     ###         if (s < 32) rl |= b << s;
+ 66c:	|     /--|--------|-- 04e86263          	bltu	x16,x14,6b0 <inv_p+0x80>
+ 670:	|     |  |        |   00e797b3          	sll	x15,x15,x14
+ 674:	|     |  |        |   00f5e5b3          	or	x11,x11,x15
+     ###         s += 4;
+ 678:	|  /--|--|--------|-> 00470793          	addi	x15,x14,4
+ 67c:	|  |  |  |        |   0ff7f793          	andi	x15,x15,255
+     ###         if (s >= 63) s -= 63;
+ 680:	|  |  |  |  /-----|-- 04f37063          	bgeu	x6,x15,6c0 <inv_p+0x90>
+ 684:	|  |  |  |  |     |   fc570713          	addi	x14,x14,-59
+ 688:	|  |  |  |  |     |   0ff77713          	andi	x14,x14,255
+     ###     for (j = 0; j < 63; j++) {
+ 68c:	|  |  |  |  |  /--|-> 00168693          	addi	x13,x13,1
+ 690:	|  |  |  |  |  |  \-- fd1696e3          	bne	x13,x17,65c <inv_p+0x2c>
+     ###     BLK[0] = rh;
+ 694:	|  |  |  |  |  |      020007b7          	lui	x15,0x2000
+ 698:	|  |  |  |  |  |      04c7a423          	sw	x12,72(x15) # 2000048 <__bss_end+0x48>
+     ###     BLK[1] = rl;
+ 69c:	|  |  |  |  |  |      04b7a623          	sw	x11,76(x15)
+     ### }
+ 6a0:	|  |  |  |  |  |      00008067          	jalr	x0,0(x1)
+     ###         b = (j < 32) ? (BLK[1] >> j) : (BLK[0] >> (j - 32));
+ 6a4:	\--|--|--|--|--|----> fe068793          	addi	x15,x13,-32
+ 6a8:	   |  |  |  |  |      00f557b3          	srl	x15,x10,x15
+ 6ac:	   |  |  \--|--|----- fbdff06f          	jal	x0,668 <inv_p+0x38>
+     ###         else        rh |= b << (s - 32);
+ 6b0:	   |  \-----|--|----> fe070e93          	addi	x29,x14,-32
+ 6b4:	   |        |  |      01d797b3          	sll	x15,x15,x29
+ 6b8:	   |        |  |      00f66633          	or	x12,x12,x15
+ 6bc:	   \--------|--|----- fbdff06f          	jal	x0,678 <inv_p+0x48>
+     ###         if (s >= 63) s -= 63;
+ 6c0:	            \--|----> 00078713          	addi	x14,x15,0
+ 6c4:	               \----- fc9ff06f          	jal	x0,68c <inv_p+0x5c>
+
+000006c8 <present_msg>:
+     ###     msg[0] = BLK[0] >> 16;
+ 6c8:	020007b7          	lui	x15,0x2000
+ 6cc:	04a7d703          	lhu	x14,74(x15) # 200004a <__bss_end+0x4a>
+ 6d0:	00e50023          	sb	x14,0(x10)
+     ###     msg[1] = BLK[0] >> 8;
+ 6d4:	0487a703          	lw	x14,72(x15)
+ 6d8:	00875713          	srli	x14,x14,0x8
+ 6dc:	00e500a3          	sb	x14,1(x10)
+     ###     msg[2] = BLK[0];
+ 6e0:	0487a703          	lw	x14,72(x15)
+ 6e4:	00e50123          	sb	x14,2(x10)
+     ###     msg[3] = BLK[1] >> 24;
+ 6e8:	04f7c703          	lbu	x14,79(x15)
+ 6ec:	00e501a3          	sb	x14,3(x10)
+     ###     msg[4] = BLK[1] >> 16;
+ 6f0:	04e7d783          	lhu	x15,78(x15)
+ 6f4:	00f50223          	sb	x15,4(x10)
+     ### }
+ 6f8:	00008067          	jalr	x0,0(x1)
+
+000006fc <edge>:
+     ###     uint32_t acc = ACC;
+ 6fc:	                   020005b7          	lui	x11,0x2000
+ 700:	                   0505a783          	lw	x15,80(x11) # 2000050 <__bss_end+0x50>
+     ###     uint8_t b = (e >> 20) & 63;
+ 704:	                   01455713          	srli	x14,x10,0x14
+     ###     uint8_t a = e >> 26;
+ 708:	                   01a55693          	srli	x13,x10,0x1a
+     ###     uint8_t u = acc >> 8;
+ 70c:	                   0087d813          	srli	x16,x15,0x8
+     ###     uint8_t w = (e >> 13) & 127;
+ 710:	                   00d55513          	srli	x10,x10,0xd
+     ###     uint8_t u = acc >> 8;
+ 714:	                   0ff87613          	andi	x12,x16,255
+     ###     uint8_t b = (e >> 20) & 63;
+ 718:	                   03f77713          	andi	x14,x14,63
+     ###     uint8_t w = (e >> 13) & 127;
+ 71c:	                   07f57513          	andi	x10,x10,127
+     ###     if (u == 0) {
+ 720:	            /----- 04061663          	bne	x12,x0,76c <Path_Planner_Dec.c.249376f7+0x8>
+     ###         if (d[a] + w < d[b]) { d[b] = d[a] + w; acc |= 1; }
+ 724:	            |      02058593          	addi	x11,x11,32
+ 728:	            |      00b686b3          	add	x13,x13,x11
+ 72c:	            |      0006c603          	lbu	x12,0(x13)
+ 730:	            |      00b70733          	add	x14,x14,x11
+ 734:	            |      00074583          	lbu	x11,0(x14)
+ 738:	            |      00a60633          	add	x12,x12,x10
+ 73c:	            |  /-- 00b65663          	bge	x12,x11,748 <edge+0x4c>
+ 740:	            |  |   00c70023          	sb	x12,0(x14)
+ 744:	            |  |   0017e793          	ori	x15,x15,1
+     ###         if (d[b] + w < d[a]) { d[a] = d[b] + w; acc |= 1; }
+ 748:	            |  \-> 00074703          	lbu	x14,0(x14)
+ 74c:	            |      00a70533          	add	x10,x14,x10
+ 750:	            |      0006c703          	lbu	x14,0(x13)
+ 754:	/-----------|----- 00e55663          	bge	x10,x14,760 <edge+0x64>
+ 758:	|           |      00a68023          	sb	x10,0(x13)
+ 75c:	|           |      0017e793          	ori	x15,x15,1
+     ###     ACC = acc;
+ 760:	>-----------|----> 02000737          	lui	x14,0x2000
+ 764:	|           |      04f72823          	sw	x15,80(x14) # 2000050 <__bss_end+0x50>
+     ### }
+ 768:	|           |      00008067          	jalr	x0,0(x1)
+     ###     uint8_t a = e >> 26;
+ 76c:	|           \----> 0ff6f313          	andi	x6,x13,255
+     ###         if (u == a && d[b] + w == d[u]) x = b;
+ 770:	|  /-------------- 06c69663          	bne	x13,x12,7dc <Path_Planner_Dec.c.249376f7+0x78>
+ 774:	|  |               00e588b3          	add	x17,x11,x14
+ 778:	|  |               0ff87e13          	andi	x28,x16,255
+ 77c:	|  |               0208c883          	lbu	x17,32(x17)
+ 780:	|  |               01c585b3          	add	x11,x11,x28
+ 784:	|  |               0205c583          	lbu	x11,32(x11)
+ 788:	|  |               00a888b3          	add	x17,x17,x10
+ 78c:	|  +-------------- 04b89863          	bne	x17,x11,7dc <Path_Planner_Dec.c.249376f7+0x78>
+     ###         if (u == b && d[a] + w == d[u]) x = a;
+ 790:	|  |     /-------- 02c71663          	bne	x14,x12,7bc <Path_Planner_Dec.c.249376f7+0x58>
+ 794:	|  |  /--|-------> 02000737          	lui	x14,0x2000
+ 798:	|  |  |  |         00d706b3          	add	x13,x14,x13
+ 79c:	|  |  |  |         0ff87813          	andi	x16,x16,255
+ 7a0:	|  |  |  |         0206c683          	lbu	x13,32(x13)
+ 7a4:	|  |  |  |         01070833          	add	x16,x14,x16
+ 7a8:	|  |  |  |         02084703          	lbu	x14,32(x16)
+ 7ac:	|  |  |  |         00a68533          	add	x10,x13,x10
+ 7b0:	|  |  |  |  /----- 00e51863          	bne	x10,x14,7c0 <Path_Planner_Dec.c.249376f7+0x5c>
+     ###     uint8_t a = e >> 26;
+ 7b4:	|  |  |  |  |      00030613          	addi	x12,x6,0
+ 7b8:	|  |  |  |  |  /-- 00c0006f          	jal	x0,7c4 <Path_Planner_Dec.c.249376f7+0x60>
+     ###         if (u == b && d[a] + w == d[u]) x = a;
+ 7bc:	|  |  |  \--|--|-> 00070613          	addi	x12,x14,0 # 2000000 <__bss_end>
+     ###         if (x && ((acc & 255) == 0 || x < (acc & 255))) acc = (acc & ~255u) | x;
+ 7c0:	+--|--|-----\--|-X fa0600e3          	beq	x12,x0,760 <edge+0x64>
+ 7c4:	|  |  |        \-> 0ff7f713          	andi	x14,x15,255
+ 7c8:	|  |  |        /-- 00070463          	beq	x14,x0,7d0 <Path_Planner_Dec.c.249376f7+0x6c>
+ 7cc:	+--|--|--------|-- f8e67ae3          	bgeu	x12,x14,760 <edge+0x64>
+ 7d0:	|  |  |        \-> f007f793          	andi	x15,x15,-256
+ 7d4:	|  |  |            00c7e7b3          	or	x15,x15,x12
+ 7d8:	+--|--|----------- f89ff06f          	jal	x0,760 <edge+0x64>
+     ###         if (u == b && d[a] + w == d[u]) x = a;
+ 7dc:	\--\--|----------X f8c712e3          	bne	x14,x12,760 <edge+0x64>
+ 7e0:	      |            00000613          	addi	x12,x0,0
+ 7e4:	      \----------- fb1ff06f          	jal	x0,794 <Path_Planner_Dec.c.249376f7+0x30>
+
+000007e8 <plan_init>:
+     ### static NOINL uint8_t plan_init(uint8_t t, uint8_t *path) {
+ 7e8:	       ff010113          	addi	x2,x2,-16
+ 7ec:	       00812423          	sw	x8,8(x2)
+ 7f0:	       00112623          	sw	x1,12(x2)
+ 7f4:	       00912223          	sw	x9,4(x2)
+     ###     uint8_t s = START, i;
+ 7f8:	       02000437          	lui	x8,0x2000
+ 7fc:	       02044783          	lbu	x15,32(x8) # 2000020 <__bss_end+0x20>
+     ###     PATHP = path;
+ 800:	       04b42c23          	sw	x11,88(x8)
+     ###     if (s < 1 || s > 36 || t < 1 || t > 36) return 0;
+ 804:	       02300713          	addi	x14,x0,35
+     ###     uint8_t s = START, i;
+ 808:	       0ff7f793          	andi	x15,x15,255
+     ###     path[0] = s;
+ 80c:	       00f58023          	sb	x15,0(x11)
+     ###     if (s < 1 || s > 36 || t < 1 || t > 36) return 0;
+ 810:	       fff78793          	addi	x15,x15,-1
+ 814:	       0ff7f793          	andi	x15,x15,255
+ 818:	/----- 04f76c63          	bltu	x14,x15,870 <plan_init+0x88>
+ 81c:	|      fff50793          	addi	x15,x10,-1
+ 820:	|      0ff7f793          	andi	x15,x15,255
+ 824:	|      00050493          	addi	x9,x10,0
+ 828:	|      00000513          	addi	x10,x0,0
+ 82c:	|  /-- 02f76863          	bltu	x14,x15,85c <plan_init+0x74>
+     ###     for (i = 1; i <= 36; i++) DIST[i] = INF;     // distance of every node to t: unknown
+ 830:	|  |   02400613          	addi	x12,x0,36
+ 834:	|  |   0ff00593          	addi	x11,x0,255
+ 838:	|  |   02140513          	addi	x10,x8,33
+ 83c:	|  |   11c000ef          	jal	x1,958 <memset>
+     ###     DIST[t] = 0;
+ 840:	|  |   009407b3          	add	x15,x8,x9
+ 844:	|  |   02078023          	sb	x0,32(x15)
+     ###     END = t; CNT = 1; CUR = 0;
+ 848:	|  |   049402a3          	sb	x9,69(x8)
+ 84c:	|  |   00100793          	addi	x15,x0,1
+ 850:	|  |   04f40323          	sb	x15,70(x8)
+ 854:	|  |   040403a3          	sb	x0,71(x8)
+     ###     return 1;
+ 858:	|  |   00100513          	addi	x10,x0,1
+     ### }
+ 85c:	|  >-> 00c12083          	lw	x1,12(x2)
+ 860:	|  |   00812403          	lw	x8,8(x2)
+ 864:	|  |   00412483          	lw	x9,4(x2)
+ 868:	|  |   01010113          	addi	x2,x2,16
+ 86c:	|  |   00008067          	jalr	x0,0(x1)
+     ###     if (s < 1 || s > 36 || t < 1 || t > 36) return 0;
+ 870:	\--|-> 00000513          	addi	x10,x0,0
+ 874:	   \-- fe9ff06f          	jal	x0,85c <plan_init+0x74>
+
+00000878 <start_pass>:
+     ###     ACC = (uint32_t)CUR << 8;
+ 878:	02000737          	lui	x14,0x2000
+ 87c:	04774783          	lbu	x15,71(x14) # 2000047 <__bss_end+0x47>
+ 880:	0ff7f793          	andi	x15,x15,255
+ 884:	00879793          	slli	x15,x15,0x8
+ 888:	04f72823          	sw	x15,80(x14)
+     ### }
+ 88c:	00008067          	jalr	x0,0(x1)
+
+00000890 <after_pass>:
+     ###     uint32_t acc = ACC;
+ 890:	             020007b7          	lui	x15,0x2000
+ 894:	             0507a703          	lw	x14,80(x15) # 2000050 <__bss_end+0x50>
+     ###     if (CUR == 0) {                                    // still finding distances
+ 898:	             0477c683          	lbu	x13,71(x15)
+ 89c:	             0ff6f693          	andi	x13,x13,255
+ 8a0:	   /-------- 04069663          	bne	x13,x0,8ec <after_pass+0x5c>
+     ###         if (acc & 1) return 1;                         // something changed: another pass
+ 8a4:	   |         00177713          	andi	x14,x14,1
+ 8a8:	   |         00100513          	addi	x10,x0,1
+ 8ac:	   |  /----- 02071e63          	bne	x14,x0,8e8 <after_pass+0x58>
+     ###         CUR = START;                                   // done: start the walk
+ 8b0:	   |  |      0207c703          	lbu	x14,32(x15)
+ 8b4:	   |  |      0ff77713          	andi	x14,x14,255
+ 8b8:	   |  |      04e783a3          	sb	x14,71(x15)
+     ###     return !(CUR == END || CNT >= 36);
+ 8bc:	/--|--|----> 020007b7          	lui	x15,0x2000
+ 8c0:	|  |  |      0477c683          	lbu	x13,71(x15) # 2000047 <__bss_end+0x47>
+ 8c4:	|  |  |      0457c703          	lbu	x14,69(x15)
+ 8c8:	|  |  |      00000513          	addi	x10,x0,0
+ 8cc:	|  |  |      0ff6f693          	andi	x13,x13,255
+ 8d0:	|  |  |      0ff77713          	andi	x14,x14,255
+ 8d4:	|  |  |  /-- 00e68863          	beq	x13,x14,8e4 <after_pass+0x54>
+ 8d8:	|  |  |  |   0467c503          	lbu	x10,70(x15)
+ 8dc:	|  |  |  |   0ff57513          	andi	x10,x10,255
+ 8e0:	|  |  |  |   02453513          	sltiu	x10,x10,36
+ 8e4:	|  |  |  \-> 0ff57513          	andi	x10,x10,255
+     ### }
+ 8e8:	|  |  >----> 00008067          	jalr	x0,0(x1)
+     ###         if ((acc & 255) == 0) return 0;                // no way on (cannot happen)
+ 8ec:	|  \--|----> 0ff77693          	andi	x13,x14,255
+ 8f0:	|     |      00000513          	addi	x10,x0,0
+ 8f4:	|     \----- fe068ae3          	beq	x13,x0,8e8 <after_pass+0x58>
+     ###         CUR = acc;
+ 8f8:	|            0ff77713          	andi	x14,x14,255
+ 8fc:	|            04e783a3          	sb	x14,71(x15)
+     ###         PATHP[CNT] = CUR;
+ 900:	|            0587a703          	lw	x14,88(x15)
+ 904:	|            0467c683          	lbu	x13,70(x15)
+ 908:	|            0477c603          	lbu	x12,71(x15)
+ 90c:	|            0ff6f693          	andi	x13,x13,255
+ 910:	|            00d70733          	add	x14,x14,x13
+ 914:	|            00c70023          	sb	x12,0(x14)
+     ###         CNT++;
+ 918:	|            0467c703          	lbu	x14,70(x15)
+ 91c:	|            00170713          	addi	x14,x14,1
+ 920:	|            0ff77713          	andi	x14,x14,255
+ 924:	|            04e78323          	sb	x14,70(x15)
+ 928:	\----------- f95ff06f          	jal	x0,8bc <after_pass+0x2c>
+
+0000092c <_set_tls>:
+ 92c:	00050213          	addi	x4,x10,0
+ 930:	00008067          	jalr	x0,0(x1)
+
+00000934 <memcpy>:
+ 934:	       00050313          	addi	x6,x10,0
+ 938:	/----- 00060e63          	beq	x12,x0,954 <memcpy+0x20>
+ 93c:	|  /-> 00058383          	lb	x7,0(x11)
+ 940:	|  |   00730023          	sb	x7,0(x6)
+ 944:	|  |   fff60613          	addi	x12,x12,-1
+ 948:	|  |   00130313          	addi	x6,x6,1
+ 94c:	|  |   00158593          	addi	x11,x11,1
+ 950:	|  \-- fe0616e3          	bne	x12,x0,93c <memcpy+0x8>
+ 954:	\----> 00008067          	jalr	x0,0(x1)
+
+00000958 <memset>:
+ 958:	       00050313          	addi	x6,x10,0
+ 95c:	/----- 00060a63          	beq	x12,x0,970 <memset+0x18>
+ 960:	|  /-> 00b30023          	sb	x11,0(x6)
+ 964:	|  |   fff60613          	addi	x12,x12,-1
+ 968:	|  |   00130313          	addi	x6,x6,1
+ 96c:	|  \-- fe061ae3          	bne	x12,x0,960 <memset+0x8>
+ 970:	\----> 00008067          	jalr	x0,0(x1)
+
+00000974 <__text_end>:
+ 974:	0000                	c.unimp
+	...

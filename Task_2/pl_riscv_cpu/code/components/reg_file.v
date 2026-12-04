@@ -13,14 +13,11 @@ module reg_file #(parameter DATA_WIDTH = 32) (
     output      [DATA_WIDTH-1:0] rd_data1, rd_data2
 );
 
-reg [DATA_WIDTH-1:0] reg_file_arr [0:31];
+reg [DATA_WIDTH-1:0] reg_file_arr [1:31];
 
-initial begin
-    reg_file_arr[0] = 0; // hardwired x0 - 0
-end
 
 // register file write logic (synchronous)
-always @(negedge clk) begin
+always @(posedge clk) begin
     if (wr_en) reg_file_arr[wr_addr] <= wr_data;
 end
 

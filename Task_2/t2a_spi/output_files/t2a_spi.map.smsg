@@ -1,0 +1,1 @@
+Warning (10268): Verilog HDL information at t2a_spi.v(65): always construct contains both blocking and non-blocking assignments File: C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v Line: 65

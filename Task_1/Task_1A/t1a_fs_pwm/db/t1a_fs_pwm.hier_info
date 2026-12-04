@@ -1,0 +1,67 @@
+|t1a_fs_pwm_bdf
+clk_50MHz => clk_50MHz.IN1
+reset_n => reset_n.IN2
+pulse_width[0] => pulse_width[0].IN1
+pulse_width[1] => pulse_width[1].IN1
+pulse_width[2] => pulse_width[2].IN1
+pulse_width[3] => pulse_width[3].IN1
+pulse_width[4] => pulse_width[4].IN1
+pwm_signal << pwm_generator:b2v_inst.pwm_signal
+clk_500Hz << pwm_generator:b2v_inst.clk_500Hz
+clk_5MHz << SYNTHESIZED_WIRE_0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|t1a_fs_pwm_bdf|pwm_generator:b2v_inst
+clk_5MHz => pwm_signal~reg0.CLK
+clk_5MHz => clk_500Hz~reg0.CLK
+clk_5MHz => pwm_counter[0].CLK
+clk_5MHz => pwm_counter[1].CLK
+clk_5MHz => pwm_counter[2].CLK
+clk_5MHz => pwm_counter[3].CLK
+clk_5MHz => pwm_counter[4].CLK
+clk_5MHz => pwm_counter[5].CLK
+clk_5MHz => pwm_counter[6].CLK
+clk_5MHz => pwm_counter[7].CLK
+clk_5MHz => pwm_counter[8].CLK
+clk_5MHz => pwm_counter[9].CLK
+clk_5MHz => pwm_counter[10].CLK
+clk_5MHz => pwm_counter[11].CLK
+clk_5MHz => pwm_counter[12].CLK
+clk_5MHz => pwm_counter[13].CLK
+reset_n => pwm_signal~reg0.ACLR
+reset_n => clk_500Hz~reg0.ACLR
+reset_n => pwm_counter[0].ACLR
+reset_n => pwm_counter[1].ACLR
+reset_n => pwm_counter[2].ACLR
+reset_n => pwm_counter[3].ACLR
+reset_n => pwm_counter[4].ACLR
+reset_n => pwm_counter[5].ACLR
+reset_n => pwm_counter[6].ACLR
+reset_n => pwm_counter[7].ACLR
+reset_n => pwm_counter[8].ACLR
+reset_n => pwm_counter[9].ACLR
+reset_n => pwm_counter[10].ACLR
+reset_n => pwm_counter[11].ACLR
+reset_n => pwm_counter[12].ACLR
+reset_n => pwm_counter[13].ACLR
+pulse_width[0] => Mult0.IN13
+pulse_width[1] => Mult0.IN12
+pulse_width[2] => Mult0.IN11
+pulse_width[3] => Mult0.IN10
+pulse_width[4] => Mult0.IN9
+clk_500Hz <= clk_500Hz~reg0.DB_MAX_OUTPUT_PORT_TYPE
+pwm_signal <= pwm_signal~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|t1a_fs_pwm_bdf|frequency_scaling:b2v_inst4
+clk_50MHz => clk_5MHz~reg0.CLK
+clk_50MHz => counter[0].CLK
+clk_50MHz => counter[1].CLK
+clk_50MHz => counter[2].CLK
+reset_n => clk_5MHz~reg0.ACLR
+reset_n => counter[0].ACLR
+reset_n => counter[1].ACLR
+reset_n => counter[2].PRESET
+clk_5MHz <= clk_5MHz~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

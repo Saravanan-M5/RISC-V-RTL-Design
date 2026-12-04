@@ -113,26 +113,30 @@ task test_input;
     begin
         // test input begin
         is_encrypted = 1;                       // 1: enc_block is used, 0: next_node is used
-        current_node = 7;                       // where the bot is (35 = start box)
+        current_node = 12;                       // where the bot is (35 = start box)
         next_node    = 0;                       // is_encrypted = 0: the node to go to
-        enc_block    = 64'hE3399C2AAF0E5CA0;    // is_encrypted = 1: encrypted code, 16 hex digits
+        enc_block    = 64'h21020660468109D7;    // is_encrypted = 1: encrypted code, 16 hex digits
         // expected path from the C simulator, first node first
-        expect_node(7);
-        expect_node(5);
+		  expect_node(12);
+		  expect_node(9);
+        expect_node(11);
         expect_node(8);
-        expect_node(20);
-        expect_node(27);
-        expect_node(29);
-        expect_node(26);
+        expect_node(5);
+        expect_node(7);
+        expect_node(15);
+		  expect_node(14);
+		  expect_node(13);
+		  expect_node(30);
+		  expect_node(33);
         // done flag 0: expected path of run 2, from the drop node to the next pick-up node
-        expect_next_node(26);
-        expect_next_node(29);
-        expect_next_node(27);
-        expect_next_node(20);
-        expect_next_node(8);
-        expect_next_node(11);
-        expect_next_node(9);
-        expect_next_node(12);
+        expect_next_node(33);
+        expect_next_node(30);
+        expect_next_node(13);
+        expect_next_node(14);
+        expect_next_node(4);
+        expect_next_node(1);
+        //expect_next_node(9);
+        expect_next_node(36);
         // test input end
     end
 endtask

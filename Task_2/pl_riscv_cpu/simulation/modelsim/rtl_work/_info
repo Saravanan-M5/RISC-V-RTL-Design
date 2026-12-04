@@ -1,0 +1,395 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/simulation/modelsim
+vadder
+Z1 !s110 1794548420
+!i10b 1
+!s100 jXE67fZjiCj2W4l?`i:H?0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IR?:2=l`8<IZLB`RRPfAHB0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1791639316
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/adder.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/adder.v
+!i122 13
+L0 4 8
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1794548420.000000
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/adder.v|
+!i113 1
+Z7 o-vlog01compat -work work
+Z8 !s92 -vlog01compat -work work +incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components
+Z9 tCvgOpt 0
+valu
+R1
+!i10b 1
+!s100 R@WkId`l5lZI;fo2VcZk10
+R2
+IkPG6eXz66CRGcJZY4@2E01
+R3
+R0
+w1792927083
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/alu.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/alu.v
+!i122 12
+L0 5 42
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/alu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/alu.v|
+!i113 1
+R7
+R8
+R9
+valu_decoder
+R1
+!i10b 1
+!s100 Q^`4OHmIQHk9K4fX@YWn=1
+R2
+I3hM]`469^9a4m9iPEo^aY3
+R3
+R0
+w1792052970
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/alu_decoder.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/alu_decoder.v
+!i122 11
+L0 4 36
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/alu_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/alu_decoder.v|
+!i113 1
+R7
+R8
+R9
+vbranching_unit
+Z10 !s110 1794548419
+!i10b 1
+!s100 dE?_Y0fj0TC;PTOY^dP2j0
+R2
+IDb1CRIE@og>UD1o>X5g4z3
+R3
+R0
+w1792058619
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/branching_unit.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/branching_unit.v
+!i122 3
+L0 4 23
+R5
+r1
+!s85 0
+31
+Z11 !s108 1794548419.000000
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/branching_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/branching_unit.v|
+!i113 1
+R7
+R8
+R9
+vcontroller
+R1
+!i10b 1
+!s100 DUbDfC0[NeU8KJdPN@<=:3
+R2
+Inz8`Ql?;YCAKY@[[0T9553
+R3
+R0
+w1792934146
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/controller.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/controller.v
+!i122 10
+L0 4 20
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/controller.v|
+!i113 1
+R7
+R8
+R9
+vdata_mem
+R10
+!i10b 1
+!s100 6JR2Vdc2<;O9K2LQc2@041
+R2
+I?2:>:8KnizLF6?bHj4i160
+R3
+R0
+w1792945329
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/data_mem.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/data_mem.v
+!i122 2
+L0 4 78
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/data_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/data_mem.v|
+!i113 1
+R7
+Z12 !s92 -vlog01compat -work work +incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code
+R9
+vdatapath
+R1
+!i10b 1
+!s100 LkOb_7oaSiJVA08m@oBDn0
+R2
+IS45_`QbJW;2]3zol=HM<Y2
+R3
+R0
+w1792944582
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/datapath.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/datapath.v
+!i122 9
+L0 1 245
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/datapath.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/datapath.v|
+!i113 1
+R7
+R8
+R9
+vimm_extend
+R1
+!i10b 1
+!s100 KCY0HN8a_SDDT@o^3341e2
+R2
+IJ9;O=Y60[E`>V2PXM`oC]2
+R3
+R0
+R4
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/imm_extend.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/imm_extend.v
+!i122 8
+L0 3 21
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/imm_extend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/imm_extend.v|
+!i113 1
+R7
+R8
+R9
+vinstr_mem
+R1
+!i10b 1
+!s100 edU3X0aMQ1]cL11M;OEm01
+R2
+InI3>_NSFWSU:>n^7L`UGa2
+R3
+R0
+R4
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/instr_mem.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/instr_mem.v
+!i122 14
+L0 4 17
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/instr_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/instr_mem.v|
+!i113 1
+R7
+R12
+R9
+vmain_decoder
+R10
+!i10b 1
+!s100 3i;a3A6g6UO7Rz4]KEW112
+R2
+ID0^30B4P8IlQ^NS7U>KAf0
+R3
+R0
+R4
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/main_decoder.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/main_decoder.v
+!i122 7
+L0 4 32
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/main_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/main_decoder.v|
+!i113 1
+R7
+R8
+R9
+vmux2
+R10
+!i10b 1
+!s100 O<Ld`3jD6QL?6PIEe_QAk1
+R2
+ILng2:b=:iTBPoObREKP6;0
+R3
+R0
+R4
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/mux2.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/mux2.v
+!i122 6
+Z13 L0 4 9
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/mux2.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/mux2.v|
+!i113 1
+R7
+R8
+R9
+vmux4
+R10
+!i10b 1
+!s100 V4YdM>hK^I8CMb?cH8Cej3
+R2
+I2Fg0b1:CiZno_?Fkdh<bh3
+R3
+R0
+R4
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/mux4.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/mux4.v
+!i122 5
+R13
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/mux4.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/mux4.v|
+!i113 1
+R7
+R8
+R9
+vpl_riscv_cpu
+!s110 1794548418
+!i10b 1
+!s100 7_l1:_XbY^Il7U59L^h2o0
+R2
+Ig=P]PZN3Kl0I=ShbBhc1b2
+R3
+R0
+w1792935611
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v
+!i122 0
+L0 3 43
+R5
+r1
+!s85 0
+31
+!s108 1794548418.000000
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v|
+!i113 1
+R7
+R12
+R9
+vreg_file
+R10
+!i10b 1
+!s100 h42HKoWiaS>aDDlgW:VoS0
+R2
+IY6REPenH98U8=6f[]P@]12
+R3
+R0
+w1792943791
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/reg_file.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/reg_file.v
+!i122 4
+L0 8 21
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/reg_file.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/components/reg_file.v|
+!i113 1
+R7
+R8
+R9
+vriscv_cpu
+R10
+!i10b 1
+!s100 P5^4Az:EljSm1FnLhiBJa1
+R2
+INUei91N6^JXoe3Z]M;Ac80
+R3
+R0
+w1792934838
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/riscv_cpu.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/riscv_cpu.v
+!i122 1
+L0 3 35
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/code/riscv_cpu.v|
+!i113 1
+R7
+R12
+R9
+vtb
+!s110 1794548421
+!i10b 1
+!s100 54`52cD4]?;zGPCA;:63i2
+R2
+I0nXL0N7_mZTfTR@^S9_1I0
+R3
+R0
+R4
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/.test/tb.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/.test/tb.v
+!i122 15
+L0 3 521
+R5
+r1
+!s85 0
+31
+!s108 1794548421.000000
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/.test|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/.test/tb.v|
+!i113 1
+R7
+!s92 -vlog01compat -work work +incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/pl_riscv_cpu/.test
+R9

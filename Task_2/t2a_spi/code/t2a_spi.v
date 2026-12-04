@@ -53,12 +53,81 @@ module t2a_spi
     output reg busy
 );
 
+
 //////////////////DO NOT MAKE ANY CHANGES ABOVE THIS LINE //////////////////
 
+reg [SPI_WORD_LENGTH - 1:0] rx_buff;
+reg [15:0]                  cyc_count;
+reg [3:0]                   bit_count;
 
-/*
- add your code here 
- */
+
+
+always @(posedge clk_50MHz or negedge rst_n) begin
+
+if(!rst_n) begin
+
+	sclk_out <= 0;
+	cs_out <= 1;
+	mosi_output <= 0;
+	rx_data <= 0;
+	busy <= 0;
+	rx_buff <= 0;
+	cyc_count <= 0;
+	bit_count <= 0;
+	
+	
+end else begin
+   if(!busy) begin 
+	   sclk_out <= 0;
+		cs_out <= 1;
+		cyc_count <= 0;
+   
+		if (start) begin
+			busy <= 1;
+			rx_buff <= 0;
+			bit_count <= 0;
+			mosi_output <= tx_data[SPI_WORD_LENGTH-1];
+			cs_out <= 0;
+			
+		end
+	end else begin
+	         
+		    	if (cyc_count == HALF_PERIOD) begin
+			      cyc_count <= 1;
+				 
+				   if (!sclk_out) begin
+					   
+					  sclk_out <= 1'b1;
+					  rx_buff <= {rx_buff[SPI_WORD_LENGTH - 2:0],miso_input};
+					  bit_count <= bit_count + 1'b1;
+					  
+					end else begin
+					
+					   sclk_out <= 1'b0;
+					  
+					  if (bit_count == 8) begin
+					  
+					    rx_data <= rx_buff;
+						 busy <= 0;
+						 cs_out <= 1;
+						 mosi_output <= 0;
+						 
+					  end else begin
+					    
+						 mosi_output <= tx_data[SPI_WORD_LENGTH - bit_count - 1];
+						 
+					  end
+				   end
+					
+				 end else begin
+				  cyc_count <= cyc_count + 1'b1;
+				  
+		    end		  		  		  
+					  
+	    end
+	end
+		
+end	
 
 //////////////////DO NOT MAKE ANY CHANGES BELOW THIS LINE //////////////////
 

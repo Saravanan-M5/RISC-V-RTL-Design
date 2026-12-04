@@ -1,0 +1,59 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/simulation/modelsim
+vt2a_spi
+Z1 !s110 1791999251
+!i10b 1
+!s100 _8bMd1Z;]D:4n4W?93RRZ1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IfO@Yl7XKH4BbBcmX8?^X53
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1791999180
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v
+!i122 0
+L0 32 103
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1791999251.000000
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v|
+!i113 1
+Z6 o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code
+Z7 tCvgOpt 0
+vtb
+R1
+!i10b 1
+!s100 DEC`KeA[UF]?bZz67[M`>0
+R2
+IM^=7IjS_jW99NIQ]@IYXO3
+R3
+R0
+w1791639316
+8C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v
+FC:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v
+!i122 1
+L0 5 147
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test|C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v|
+!i113 1
+R6
+!s92 -vlog01compat -work work +incdir+C:/Users/sarav/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test
+R7

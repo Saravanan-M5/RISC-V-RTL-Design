@@ -1,7 +1,7 @@
 
 // data_mem.v - data memory
 
-module data_mem #(parameter DATA_WIDTH = 32, ADDR_WIDTH = 32, MEM_SIZE = 64) (
+module data_mem #(parameter DATA_WIDTH = 32, ADDR_WIDTH = 32, MEM_SIZE = 32) (
     input       clk, wr_en,
     input [2:0] funct3,
     input       [ADDR_WIDTH-1:0] wr_addr, wr_data,
@@ -25,6 +25,13 @@ always @(posedge clk) begin
                     2'b11: data_ram[word_addr][31:24] = wr_data[7:0];
                 endcase
             end
+				3'b001: begin //sh
+				    case (wr_addr[1:0])
+					     2'b00: data_ram[word_addr][ 15: 0] = wr_data[15:0];
+						  2'b10: data_ram[word_addr][ 31:16] = wr_data[15:0];
+						  default:data_ram[word_addr] <= wr_data;
+					 endcase
+				end
             3'b010: data_ram[word_addr] <= wr_data; // sw
         endcase
     end
@@ -40,6 +47,15 @@ always @(*) begin
                 2'b11: rd_data_mem = {{24{data_ram[word_addr][31]}}, data_ram[word_addr][31:24]};
             endcase
         end
+		  
+		  3'b001: begin //lh
+            case (wr_addr[1:0])
+                2'b00: rd_data_mem = {{16{data_ram[word_addr][ 15]}}, data_ram[word_addr][ 15: 0]};
+                2'b10: rd_data_mem = {{16{data_ram[word_addr][ 31]}}, data_ram[word_addr][ 31: 16]};
+					 default: rd_data_mem = 32'b0;
+            endcase
+		  end
+		  
         3'b100: begin // lbu
             case (wr_addr[1:0])
                 2'b00: rd_data_mem = {24'b0, data_ram[word_addr][ 7: 0]};
@@ -48,6 +64,15 @@ always @(*) begin
                 2'b11: rd_data_mem = {24'b0, data_ram[word_addr][31:24]};
             endcase
         end
+		  
+		  3'b101: begin //lhu
+            case (wr_addr[1:0])
+                2'b00: rd_data_mem = {16'b0, data_ram[word_addr][ 15: 0]};
+                2'b10: rd_data_mem = {16'b0, data_ram[word_addr][ 31: 16]};
+					 default: rd_data_mem = 32'b0;
+            endcase
+		  end
+		  
         3'b010: rd_data_mem = data_ram[word_addr]; // lw
         default: rd_data_mem = 32'bx;
     endcase

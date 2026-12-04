@@ -5,12 +5,12 @@ module controller (
     input [6:0]  op,
     input [2:0]  funct3,
     input        funct7b5,
-    output       [1:0] ResultSrc,
+    output [1:0] ResultSrc,
     output       MemWrite,
     output       ALUSrc,
     output       RegWrite, Branch, Jump, Jalr,
     output [1:0] ImmSrc,
-    output [2:0] ALUControl
+    output [3:0] ALUControl
 );
 
 wire [1:0] ALUOp;

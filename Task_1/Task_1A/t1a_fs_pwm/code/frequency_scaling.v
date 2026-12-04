@@ -26,10 +26,29 @@ module frequency_scaling (
 //////////////////DO NOT MAKE ANY CHANGES ABOVE THIS LINE //////////////////
 
 
-/*
- add your code here 
- */
+reg [2:0] counter;
 
+
+always @(posedge clk_50MHz or negedge reset_n) begin
+ if (!reset_n) begin
+   counter<= 3'd4;
+	clk_5MHz <= 0;
+
+ end else begin
+   if(counter==3'd4 ) begin
+	  counter <= 3'd0;
+	  clk_5MHz <= ~ clk_5MHz; 
+	end
+	
+	else begin
+	 counter <= counter + 3'd1;
+	 
+	end
+  
+  end
+  
+ end
+ 
 //////////////////DO NOT MAKE ANY CHANGES BELOW THIS LINE //////////////////
 
 endmodule

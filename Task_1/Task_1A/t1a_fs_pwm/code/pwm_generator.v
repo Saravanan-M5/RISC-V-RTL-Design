@@ -24,10 +24,30 @@ module pwm_generator(
 );
 
 //////////////////DO NOT MAKE ANY CHANGES ABOVE THIS LINE //////////////////
+reg [13:0] pwm_counter;
 
-/*
- add your code here 
- */
+always @(posedge clk_5MHz or negedge reset_n) begin
+    if (!reset_n) begin
+        pwm_counter <= 14'd0;
+        clk_500Hz  <= 1'b0;
+        pwm_signal <= 1'b0;
+    end
+    else begin
+        if (pwm_counter == 14'd9999)
+            pwm_counter <= 14'd0;
+        else
+            pwm_counter <= pwm_counter + 14'd1;
+
+        clk_500Hz <= (pwm_counter < 14'b5000);
+
+        if (pwm_counter < (pulse_width * 14'd500))
+            pwm_signal <= 1'b1;
+        else
+            pwm_signal <= 1'b0;
+    end
+end
+
+
  
 //////////////////DO NOT MAKE ANY CHANGES BELOW THIS LINE//////////////////
 
